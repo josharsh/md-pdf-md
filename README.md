@@ -171,26 +171,105 @@ All processing happens **locally on your machine** - no cloud APIs, no data leav
 
 ## 💡 Use Cases
 
-**Developers**: Beautiful README PDFs with syntax highlighting
+### Development & Documentation
+
+**Open Source READMEs**: Beautiful PDFs with syntax highlighting
 ```bash
 md-pdf-md README.md --theme github-dark
+# Perfect for sharing project documentation offline
 ```
 
-**Enterprises**: Professional reports and documentation
+**API Documentation**: Generate professional PDF docs from Markdown
+```bash
+md-pdf-md api-docs.md --theme minimal --toc
+# Automatically includes table of contents with page numbers
+```
+
+**Code Documentation**: Export technical specs with highlighted code
+```bash
+md-pdf-md architecture.md --theme github --highlight-theme nord
+# Syntax highlighting for multiple languages
+```
+
+### Content Creation
+
+**Blog Posts to PDF**: Archive or share blog content
+```bash
+md-pdf-md blog-post.md --theme minimal
+# Convert your blog posts for offline reading or print
+```
+
+**eBooks & Guides**: Create formatted digital books
+```bash
+md-pdf-md ebook-chapter-1.md --theme academic --format Letter --page-numbers
+# Professional formatting for self-publishing
+```
+
+**Presentation Slides**: Quick slide decks from Markdown
+```bash
+md-pdf-md presentation.md --theme github-dark --no-toc
+# Clean slides without table of contents
+```
+
+### Academic & Research
+
+**Research Papers**: Format academic papers with proper styling
+```bash
+md-pdf-md research-paper.md --theme academic --format Letter
+# Serif fonts and professional formatting for academic work
+```
+
+**Thesis Documents**: Convert thesis chapters to PDF
+```bash
+md-pdf-md thesis-chapter-3.md --theme academic --toc --page-numbers
+# Includes TOC and page numbers for formal documents
+```
+
+**Extract Notes from PDFs**: Convert lecture slides or papers to editable Markdown
+```bash
+md-pdf-md lecture-slides.pdf
+# Edit, annotate, then convert back to PDF
+md-pdf-md lecture-slides.md --theme minimal
+```
+
+### Business & Enterprise
+
+**Quarterly Reports**: Professional business documents
 ```bash
 md-pdf-md quarterly-report.md --theme academic --format Letter
+# Formal styling for corporate reports
 ```
 
-**Writers**: Edit PDFs by converting to Markdown
+**Meeting Notes to PDF**: Share meeting minutes professionally
 ```bash
-md-pdf-md document.pdf    # Edit the .md, then convert back!
-md-pdf-md document.md
+md-pdf-md team-meeting-2024-10.md --theme github
+# Quick conversion for distribution
 ```
 
-**Students**: Format papers and extract notes from PDFs
+**Contract Review**: Extract text from PDF contracts for editing
 ```bash
-md-pdf-md thesis.md --theme academic
-md-pdf-md lecture-slides.pdf
+md-pdf-md contract.pdf -o contract.md
+# Edit in Markdown, track changes in git
+```
+
+### Personal Use
+
+**Resume/CV**: Create professional resume PDFs
+```bash
+md-pdf-md resume.md --theme minimal --no-toc --format Letter
+# Clean, minimal design for job applications
+```
+
+**Recipe Books**: Format personal recipe collections
+```bash
+md-pdf-md recipes.md --theme minimal --toc
+# Organize and print your favorite recipes
+```
+
+**Travel Itineraries**: Offline-friendly travel docs
+```bash
+md-pdf-md trip-itinerary.md --theme github
+# Have your plans accessible without internet
 ```
 
 ## 🐛 Troubleshooting
