@@ -18,7 +18,8 @@
     "build": "tsc",
     "prepare": "npm run build",
     "dev": "tsc --watch",
-    "test": "node dist/cli.js examples/README.md"
+    "test": "npm run test:themes && node dist/cli.js examples/README.md",
+    "test:themes": "npm run build && node --test tests/themes.test.mjs"
   },
   "keywords": [
     "markdown",
